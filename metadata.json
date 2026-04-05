@@ -1,0 +1,8 @@
+{
+  "name": "SENTRIX",
+  "description": "AI-Powered Multi-Sector Monitoring for Defence, Industry, and Campus security.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
